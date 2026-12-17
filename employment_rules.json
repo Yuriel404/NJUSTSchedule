@@ -1,0 +1,81 @@
+{
+  "version": 1,
+  "columns": {
+    "jobs": {
+      "list": {
+        "method": "POST",
+        "path": "/web/wsjysc/lbxq/getZpgwPageList",
+        "body": {
+          "xxdm": "{schoolCode}",
+          "jbdd": "",
+          "kssj": "",
+          "jssj": "",
+          "lmid": ""
+        }
+      },
+      "detail": {
+        "path": "/web/wsjysc/lbxq/getZpgwxq",
+        "query": { "zpgwid": "{id}", "xxdm": "{schoolCode}" }
+      },
+      "sourceUrl": "https://njust.91job.org.cn/sub-station/jobDetails?zpgwid={id}&xxdm={schoolCode}"
+    },
+    "fairs": {
+      "list": {
+        "method": "POST",
+        "path": "/web/wsjysc/lbxq/getZphPageList",
+        "body": { "xxdm": "{schoolCode}", "ssxx": "{schoolCode}" }
+      },
+      "detail": { "path": "/web/wsjysc/lbxq/getZphxq/{id}" },
+      "sourceUrl": "https://njust.91job.org.cn/sub-station/recruitmentDetail?zphid={id}&xxdm={schoolCode}"
+    },
+    "lectures": {
+      "list": {
+        "method": "GET",
+        "path": "/web/wsjysc/wzsy/getLbsj",
+        "query": {
+          "lmid": "C9435D25FBCE280EE0530100007F6006",
+          "row": "2000"
+        },
+        "local": true
+      },
+      "detail": { "path": "/web/wsjysc/lbxq/getXjhxq/{id}" },
+      "sourceUrl": "https://njust.91job.org.cn/sub-station/lectureDetail?xjhid={id}&xxdm={schoolCode}"
+    },
+    "notices": {
+      "list": {
+        "method": "POST",
+        "path": "/web/wsjysc/lbxq/getTzggPageList",
+        "body": { "lmid": "{lmid}", "jbdd": "", "kssj": "", "jssj": "" }
+      },
+      "detail": { "path": "/web/wsjysc/lbxq/getTzggxq/{id}" },
+      "sourceUrl": "https://njust.91job.org.cn/sub-station/detail?xwid={id}&xxdm={schoolCode}"
+    },
+    "news": {
+      "list": {
+        "method": "POST",
+        "path": "/web/wsjysc/lbxq/getTzggPageList",
+        "body": { "lmid": "{lmid}", "jbdd": "", "kssj": "", "jssj": "" }
+      },
+      "detail": { "path": "/web/wsjysc/lbxq/getTzggxq/{id}" },
+      "sourceUrl": "https://njust.91job.org.cn/sub-station/detail?xwid={id}&xxdm={schoolCode}"
+    },
+    "public-notices": {
+      "list": {
+        "method": "POST",
+        "path": "/web/wsjysc/lbxq/getTzggPageList",
+        "body": { "lmid": "{lmid}", "jbdd": "", "kssj": "", "jssj": "" }
+      },
+      "detail": { "path": "/web/wsjysc/lbxq/getTzggxq/{id}" },
+      "sourceUrl": "https://njust.91job.org.cn/sub-station/detail?xwid={id}&xxdm={schoolCode}"
+    },
+    "grassroots": {
+      "list": {
+        "method": "POST",
+        "path": "/web/wsjysc/lbxq/getTzggPageList",
+        "body": { "lmid": "{lmid}", "jbdd": "", "kssj": "", "jssj": "" }
+      },
+      "detail": { "path": "/web/wsjysc/lbxq/getTzggxq/{id}" },
+      "sourceUrl": "https://njust.91job.org.cn/sub-station/detail?xwid={id}&xxdm={schoolCode}"
+    }
+  }
+}
